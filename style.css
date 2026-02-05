@@ -1,0 +1,215 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #ffff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu{
+    display: flex; 
+    justify-content: center;  
+    gap: 720px;
+    padding-top: 5px;
+}
+.logo{
+    width: 60px;
+    height: 60px;
+}
+.hm{
+    display: flex;
+    gap: 60px;
+    list-style-type: none;
+    margin-right: 70px;
+    /* menu end*/
+}
+ /* weston brown */
+.wes{
+    background-color: #c6a273;
+    display: flex;
+    justify-content: space-between;
+}
+.bu{
+    width: 100px;
+    height: 30px;
+    align-items: center;
+    margin-right: 30px;
+    margin-top: 30px;
+    border-radius: 5px;
+    background-color: #ffff;
+    color: #c6a273;
+    border-color: #c6a273;
+}
+.w{
+    margin-left: 30px;
+    color: #ffff;
+     /* weston brown end */
+}
+ /* welcome to weston */
+.home{
+    display: flex;
+    gap: 100px;
+}
+.ho{
+    width: 400px;
+    margin-left: 200px;
+    margin-top: 100px;
+     border-radius: 5px;
+}
+.welcome{
+     padding-top: 120px;
+}
+.to{
+    color: #c6a273;
+     /* welcome to weston end */
+}
+ /* about */
+.ab{
+     display: flex;
+     justify-content: center;
+     margin-top: 100px;
+     font-size: 20px;
+     color: black;
+}
+.e{
+    
+}
+.su{
+    width: 400px;
+    margin-right: 30px;
+    margin-top: 40px;
+    border-radius: 5px;
+}
+.about{
+    display: flex;
+    margin-top: 120px;
+    justify-content: center;
+    gap: 100px;
+}
+.us{
+    margin-top: 100px;
+    margin-left: 200px;
+     /* about end */
+}
+.or{
+     /* order */
+     display: flex;
+     justify-content: center;
+     margin-top: 100px;
+     font-size: 20px;
+     color: black;
+}
+.order{
+    display: flex;
+    margin-top: 80px;
+
+}
+.how{
+    color: #c6a273;
+}
+.by{
+     width: 400px;
+    margin-left: 200px;
+    margin-top: 100px;
+     border-radius: 5px;
+}
+.buy{
+    margin-top: 120px;
+    margin-left: 200px;
+     /* order end */
+}
+ /* products line one */
+.pr{
+     display: flex;
+     justify-content: center;
+     margin-top: 100px;
+     font-size: 20px;
+     color: black;
+}
+.flex,.flex-one,.flex-two,.list{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 60px;
+}
+.pr-two,.list-three,.pr-list,.list-one{
+    width: 150px;
+    border-radius: 10px;
+    background-color: whitesmoke; 
+    padding-top: 20px;
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-bottom: 60px;
+}
+.footer{
+    background-color: #c6a273;
+}
+.pp{
+    display: flex;
+    justify-content: center;
+    color: #ffff;
+    padding-top: 20px;
+}
+.p{
+     display: flex;
+    justify-content: center;
+    color: #ffff;
+    padding-top: 200px;
+}
+.pr-list:hover{
+    animation: products 1s;
+}
+.list-one:hover{
+     animation: products 1s;
+}
+.pr-two:hover{
+    animation: products 1s;
+}
+.list-three:hover{
+    animation: products 1s;
+}
+.lis:hover{
+    color: #c6a273;
+}
+.ab:hover{
+    color: #c6a273;
+}
+.or:hover{
+    color: #c6a273;
+}
+.pr:hover{
+    color: #c6a273;
+}
+@keyframes products{
+   0%{
+    width: 150px;
+   } 
+   50%{
+    width: 180px;
+   }
+   100%{
+    width: 150px;
+   }
+}
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #25D366;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-icon {
+    width: 35px;
+    height: 35px;
+}
